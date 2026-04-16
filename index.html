@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bah Saikou Abdoul Goudoussy — DevOps · Cybersécurité · IA</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">BSA<span class="accent">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#experience">Expériences</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about" class="mobile-link">À propos</a>
+      <a href="#skills" class="mobile-link">Compétences</a>
+      <a href="#experience" class="mobile-link">Expériences</a>
+      <a href="#projects" class="mobile-link">Projets</a>
+      <a href="cv.html" class="mobile-link">CV</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="dot"></span> Disponible pour de nouveaux projets
+      </div>
+      <h1 class="hero-title reveal">
+        Bah Saikou<br />
+        <span class="gradient-text">Abdoul Goudoussy</span>
+      </h1>
+      <p class="hero-sub reveal">
+        Ingénieur <span class="tag">DevOps</span> · <span class="tag">Cybersécurité</span> · <span class="tag">Intelligence Artificielle</span>
+      </p>
+      <p class="hero-desc reveal">
+        Je conçois des infrastructures robustes, sécurisées et intelligentes.<br />
+        De l'automatisation DevOps à la création d'agents IA, je transforme des idées complexes en solutions concrètes.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+        <a href="#contact" class="btn btn-outline">Me contacter</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label reveal">01 — À propos</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2>Ingénieur passionné par<br /><span class="gradient-text">la technologie de demain</span></h2>
+          <p>
+            Spécialisé à l'intersection du DevOps, de la cybersécurité et de l'intelligence artificielle,
+            je construis des systèmes qui allient performance, résilience et intelligence.
+          </p>
+          <p>
+            Mon approche combine une vision système globale avec une expertise technique pointue —
+            pipelines CI/CD, hardening sécuritaire, et déploiement d'agents IA autonomes.
+          </p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Domaines d'expertise</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">∞</span>
+              <span class="stat-label">Curiosité technique</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Engagement</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-card reveal">
+          <div class="terminal">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">profile.json</span>
+            </div>
+            <pre class="terminal-body"><code><span class="json-key">"name"</span>: <span class="json-str">"Bah Saikou Abdoul"</span>,
+<span class="json-key">"role"</span>: <span class="json-str">"DevOps / Cyber / IA"</span>,
+<span class="json-key">"location"</span>: <span class="json-str">"Disponible partout"</span>,
+<span class="json-key">"languages"</span>: [
+  <span class="json-str">"Python"</span>, <span class="json-str">"Java"</span>,
+  <span class="json-str">"PHP"</span>, <span class="json-str">"Bash"</span>
+],
+<span class="json-key">"focus"</span>: [
+  <span class="json-str">"Agents IA"</span>,
+  <span class="json-str">"Sécurité système"</span>,
+  <span class="json-str">"Infra as Code"</span>
+],
+<span class="json-key">"status"</span>: <span class="json-str">"open_to_work"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">02 — Compétences</div>
+      <h2 class="section-title reveal">Stack technique</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g-ai" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+              <rect x="14" y="10" width="20" height="22" rx="4" stroke="url(#g-ai)" stroke-width="2.5" fill="none"/>
+              <circle cx="19" cy="19" r="2.5" fill="url(#g-ai)"/>
+              <circle cx="29" cy="19" r="2.5" fill="url(#g-ai)"/>
+              <path d="M19 26c0 0 1.5 3 5 3s5-3 5-3" stroke="url(#g-ai)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14 20H8M34 20h6" stroke="url(#g-ai)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M19 10V6M29 10V6" stroke="url(#g-ai)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M18 32v6M24 32v6M30 32v6" stroke="url(#g-ai)" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Intelligence Artificielle</h3>
+          <p>Conception et déploiement d'agents IA, LLM, prompt engineering, pipelines ML.</p>
+          <div class="skill-tags">
+            <span>Python</span><span>LangChain</span><span>OpenAI API</span><span>RAG</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g-sec" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+              <path d="M24 4L8 11v12c0 9.5 6.8 18.4 16 21 9.2-2.6 16-11.5 16-21V11L24 4z" stroke="url(#g-sec)" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+              <path d="M17 24l5 5 9-10" stroke="url(#g-sec)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Cybersécurité</h3>
+          <p>Audits de sécurité, hardening système, analyse de vulnérabilités, sécurité applicative.</p>
+          <div class="skill-tags">
+            <span>Pentest</span><span>OWASP</span><span>Firewall</span><span>SIEM</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g-devops" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+              <path d="M24 14c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10" stroke="url(#g-devops)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M34 14l-4 4 4 4" stroke="url(#g-devops)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M34 18h4a6 6 0 0 1 0 12H14" stroke="url(#g-devops)" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="24" r="3" fill="url(#g-devops)"/>
+              <path d="M14 30l4-4-4-4" stroke="url(#g-devops)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>DevOps & Infrastructure</h3>
+          <p>CI/CD, conteneurisation, orchestration, infrastructure as code, monitoring.</p>
+          <div class="skill-tags">
+            <span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>Linux</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g-java" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
+              <path d="M20 8c0 0-4 4-4 9s4 7 4 12-4 7-4 7" stroke="url(#g-java)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M28 14c0 0-3 3-3 7s3 5 3 9-3 5-3 5" stroke="url(#g-java)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M14 38h20" stroke="url(#g-java)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M17 42h14" stroke="url(#g-java)" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Java & Spring Boot</h3>
+          <p>Développement d'APIs robustes, microservices, architecture backend enterprise.</p>
+          <div class="skill-tags">
+            <span>Java</span><span>Spring Boot</span><span>REST API</span><span>JPA</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g-laravel" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#ef4444"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+              <path d="M8 12l10 6v12l-10-6V12z" stroke="url(#g-laravel)" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M8 12l10 6 10-6-10-6-10 6z" stroke="url(#g-laravel)" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M18 18v12" stroke="url(#g-laravel)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M28 12l10 6v12l-10-6V12z" stroke="url(#g-laravel)" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M28 18v12" stroke="url(#g-laravel)" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M18 24l10-6" stroke="url(#g-laravel)" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Laravel & PHP</h3>
+          <p>Applications web full-stack, APIs RESTful, gestion de bases de données.</p>
+          <div class="skill-tags">
+            <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Eloquent</span>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs><linearGradient id="g-python" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#3b82f6"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs>
+              <path d="M24 8c-7 0-9 3-9 7v4h9v2H12c-4 0-7 2.5-7 8s3 8 7 8h3v-5c0-4 3-7 9-7s9 3 9 7v5h3c4 0 7-3 7-8s-3-8-7-8H29v-2h9v-4c0-4-2-7-9-7h-5z" stroke="url(#g-python)" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+              <circle cx="20" cy="17" r="2" fill="url(#g-python)"/>
+              <circle cx="28" cy="31" r="2" fill="url(#g-python)"/>
+            </svg>
+          </div>
+          <h3>Python</h3>
+          <p>Scripting, automatisation, data processing, développement d'outils IA et sécurité.</p>
+          <div class="skill-tags">
+            <span>FastAPI</span><span>Pandas</span><span>Requests</span><span>Automation</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-label reveal">03 — Expériences</div>
+      <h2 class="section-title reveal">Parcours professionnel</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-domain">Agent IA</span>
+            </div>
+            <h3>Développement d'Agents IA</h3>
+            <p>
+              Conception et déploiement d'agents intelligents autonomes capables d'interagir avec des APIs,
+              d'analyser des données en temps réel et de prendre des décisions automatisées.
+              Intégration de modèles LLM dans des workflows métier concrets.
+            </p>
+            <div class="timeline-tags">
+              <span>Python</span><span>LLM</span><span>Automatisation</span><span>API</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-domain">Sécurité</span>
+            </div>
+            <h3>Cybersécurité & Hardening</h3>
+            <p>
+              Mise en place de stratégies de sécurité pour des systèmes d'information.
+              Réalisation d'audits, identification de vulnérabilités, implémentation de politiques
+              de sécurité et formation aux bonnes pratiques.
+            </p>
+            <div class="timeline-tags">
+              <span>Audit</span><span>Pentest</span><span>OWASP</span><span>Hardening</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-domain">Développement</span>
+            </div>
+            <h3>Ingénierie Logicielle & DevOps</h3>
+            <p>
+              Développement d'applications backend avec Java/Spring Boot et Laravel.
+              Mise en place de pipelines CI/CD, conteneurisation avec Docker,
+              et automatisation des déploiements pour des environnements de production.
+            </p>
+            <div class="timeline-tags">
+              <span>Java</span><span>Spring Boot</span><span>Laravel</span><span>Docker</span><span>CI/CD</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">04 — Projets</div>
+      <h2 class="section-title reveal">Ce que j'ai construit</h2>
+      <div class="projects-grid">
+
+        <div class="project-card featured reveal">
+          <div class="project-header">
+            <span class="project-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="p-ai" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+                <rect x="14" y="10" width="20" height="22" rx="4" stroke="url(#p-ai)" stroke-width="2.5" fill="none"/>
+                <circle cx="19" cy="19" r="2.5" fill="url(#p-ai)"/>
+                <circle cx="29" cy="19" r="2.5" fill="url(#p-ai)"/>
+                <path d="M19 26c0 0 1.5 3 5 3s5-3 5-3" stroke="url(#p-ai)" stroke-width="2" stroke-linecap="round"/>
+                <path d="M14 20H8M34 20h6" stroke="url(#p-ai)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M19 10V6M29 10V6" stroke="url(#p-ai)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M18 32v6M24 32v6M30 32v6" stroke="url(#p-ai)" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="project-links">
+              <a href="https://github.com/saikou-abdoul" target="_blank" rel="noopener" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-badge">Featured</div>
+          <h3>Agents IA Autonomes</h3>
+          <p>Système d'agents intelligents capables d'exécuter des tâches complexes de manière autonome — navigation web, analyse de données, génération de rapports et interaction avec des APIs tierces.</p>
+          <div class="project-tags">
+            <span>Python</span><span>LLM</span><span>FastAPI</span><span>Docker</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="p-sec" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#ec4899"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+                <path d="M24 4L8 11v12c0 9.5 6.8 18.4 16 21 9.2-2.6 16-11.5 16-21V11L24 4z" stroke="url(#p-sec)" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+                <path d="M17 24l5 5 9-10" stroke="url(#p-sec)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <div class="project-links">
+              <a href="https://github.com/saikou-abdoul" target="_blank" rel="noopener" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Plateforme de Sécurité</h3>
+          <p>Outil d'audit et de monitoring de sécurité pour identifier les vulnérabilités dans les systèmes d'information et générer des rapports détaillés.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Sécurité</span><span>OWASP</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="p-devops" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#06b6d4"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+                <path d="M24 14c-5.5 0-10 4.5-10 10s4.5 10 10 10 10-4.5 10-10" stroke="url(#p-devops)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M34 14l-4 4 4 4" stroke="url(#p-devops)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M34 18h4a6 6 0 0 1 0 12H14" stroke="url(#p-devops)" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="24" cy="24" r="3" fill="url(#p-devops)"/>
+                <path d="M14 30l4-4-4-4" stroke="url(#p-devops)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+            <div class="project-links">
+              <a href="https://github.com/saikou-abdoul" target="_blank" rel="noopener" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>Pipeline DevOps Automatisé</h3>
+          <p>Infrastructure CI/CD complète avec déploiements automatisés, tests intégrés et monitoring en temps réel pour des applications en production.</p>
+          <div class="project-tags">
+            <span>Docker</span><span>CI/CD</span><span>Linux</span><span>Bash</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-header">
+            <span class="project-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs><linearGradient id="p-java" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#ef4444"/></linearGradient></defs>
+                <path d="M20 8c0 0-4 4-4 9s4 7 4 12-4 7-4 7" stroke="url(#p-java)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M28 14c0 0-3 3-3 7s3 5 3 9-3 5-3 5" stroke="url(#p-java)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M14 38h20" stroke="url(#p-java)" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M17 42h14" stroke="url(#p-java)" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="project-links">
+              <a href="https://github.com/saikou-abdoul" target="_blank" rel="noopener" class="project-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>API REST Spring Boot</h3>
+          <p>Application backend enterprise avec architecture microservices, sécurité JWT, gestion des rôles et documentation Swagger complète.</p>
+          <div class="project-tags">
+            <span>Java</span><span>Spring Boot</span><span>JWT</span><span>MySQL</span>
+          </div>
+        </div>
+
+      </div>
+      <div class="projects-cta reveal">
+        <a href="https://github.com/saikou-abdoul" target="_blank" rel="noopener" class="btn btn-outline">
+          Voir tous mes projets sur GitHub
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">05 — Contact</div>
+      <h2 class="section-title reveal">Travaillons ensemble</h2>
+      <p class="contact-desc reveal">
+        Vous avez un projet en DevOps, cybersécurité ou IA ? Je suis disponible pour discuter de collaborations, missions freelance ou opportunités professionnelles.
+      </p>
+      <div class="contact-cards reveal">
+        <a href="mailto:saykouzi2019@gmail.com" class="contact-card">
+          <div class="contact-card-icon">✉️</div>
+          <div>
+            <div class="contact-card-label">Email</div>
+            <div class="contact-card-value">saikouzi2019@gmail.com</div>
+          </div>
+        </a>
+        <a href="https://github.com/saikou-abdoul" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </div>
+          <div>
+            <div class="contact-card-label">GitHub</div>
+            <div class="contact-card-value">github.com/saikou-abdoul</div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/saikou-abdoul-bah-5651242a1" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div>
+            <div class="contact-card-label">LinkedIn</div>
+            <div class="contact-card-value">Saikou Abdoul Bah</div>
+          </div>
+        </a>
+        <a href="https://drive.google.com/drive/home" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card-icon">📁</div>
+          <div>
+            <div class="contact-card-label">Google Drive</div>
+            <div class="contact-card-value">Mes fichiers</div>
+          </div>
+        </a>
+        <a href="https://gitlab.com/saikouzi2019/portfolio" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M23.6 6.15l-1.47-4.5a.5.5 0 0 0-.47-.34.48.48 0 0 0-.48.34l-1.47 4.5h-3.3l-2.06-6.33a.5.5 0 0 0-.47-.33.5.5 0 0 0-.48.33L10.8 6.15H7.5L6.03 1.65a.5.5 0 0 0-.47-.34.48.48 0 0 0-.48.34L3.6 6.15H.3a.5.5 0 0 0-.5.5c0 .2.1.4.27.48l4.5 3.27-1.48 4.5a.5.5 0 0 0 .48.67.5.5 0 0 0 .47-.33l1.47-4.5h3.28l2.06 6.32c.08.25.32.42.59.42.27 0 .51-.17.59-.42l2.06-6.32h3.28l1.47 4.5a.5.5 0 0 0 .47.33.49.49 0 0 0 .48-.67l-1.47-4.5 4.5-3.27c.17-.08.27-.27.27-.47 0-.3-.2-.5-.5-.5z"/></svg>
+          </div>
+          <div>
+            <div class="contact-card-label">GitLab</div>
+            <div class="contact-card-value">gitlab.com/saikouzi2019</div>
+          </div>
+        </a>
+        <a href="CV-Bah-Saikou.pdf" download class="contact-card">
+          <div class="contact-card-icon">📄</div>
+          <div>
+            <div class="contact-card-label">Télécharger PDF</div>
+            <div class="contact-card-value">Mon CV</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="nav-logo">BSA<span class="accent">.</span></span>
+        <p>© 2026 Bah Saikou Abdoul Goudoussy. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
